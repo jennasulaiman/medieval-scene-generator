@@ -1,0 +1,283 @@
+/* Custom Amplify UI Auth Styles - Medieval Theme */
+
+:root {
+  --amplify-colors-brand-primary-10: #0a0a0a;
+  --amplify-colors-brand-primary-20: #1a1a2e;
+  --amplify-colors-brand-primary-40: #4a7c59;
+  --amplify-colors-brand-primary-60: #6b9b7a;
+  --amplify-colors-brand-primary-80: #90c695;
+  --amplify-colors-brand-primary-90: #b8e6c1;
+  --amplify-colors-brand-primary-100: #e8f5e8;
+}
+
+/* Main Auth Container */
+.amplify-authenticator {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 25%, #16213e 50%, #0f3460 75%, #533483 100%) !important;
+  min-height: 100vh !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: relative !important;
+}
+
+/* Magical Background */
+.amplify-authenticator::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255, 177, 153, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(120, 119, 198, 0.2) 0%, transparent 50%);
+  animation: magicalFloat 20s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes magicalFloat {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-20px) rotate(1deg); }
+  66% { transform: translateY(10px) rotate(-1deg); }
+}
+
+/* Auth Card */
+.amplify-card {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.9) 0%, rgba(26, 26, 46, 0.95) 100%) !important;
+  border: 2px solid #4a7c59 !important;
+  border-radius: 25px !important;
+  padding: 40px !important;
+  backdrop-filter: blur(20px) !important;
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(74, 124, 89, 0.2) !important;
+  position: relative !important;
+  overflow: hidden !important;
+  max-width: 450px !important;
+  width: 100% !important;
+  margin: 20px !important;
+}
+
+/* Glowing Border Animation */
+.amplify-card::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #4a7c59, #6b9b7a, #4a7c59, #6b9b7a);
+  border-radius: 25px;
+  z-index: -1;
+  animation: borderGlow 3s linear infinite;
+}
+
+@keyframes borderGlow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* Header */
+.amplify-heading {
+  font-family: 'Cinzel', serif !important;
+  font-size: 2.5rem !important;
+  color: #90c695 !important;
+  text-align: center !important;
+  margin-bottom: 30px !important;
+  text-shadow: 0 0 20px rgba(144, 198, 149, 0.7) !important;
+  font-weight: 700 !important;
+}
+
+.amplify-heading::before {
+  content: '⚔️ ';
+}
+
+.amplify-heading::after {
+  content: ' ⚔️';
+}
+
+/* Form Fields */
+.amplify-field {
+  margin-bottom: 25px !important;
+}
+
+.amplify-label {
+  font-family: 'Crimson Text', serif !important;
+  font-size: 1.1rem !important;
+  font-weight: 600 !important;
+  color: #90c695 !important;
+  margin-bottom: 8px !important;
+  text-shadow: 0 0 10px rgba(144, 198, 149, 0.5) !important;
+}
+
+.amplify-input {
+  width: 100% !important;
+  padding: 15px 20px !important;
+  background: rgba(0, 0, 0, 0.6) !important;
+  border: 2px solid #4a4a4a !important;
+  border-radius: 12px !important;
+  color: #f4f1de !important;
+  font-size: 16px !important;
+  font-family: 'Crimson Text', serif !important;
+  transition: all 0.3s ease !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+.amplify-input:focus {
+  outline: none !important;
+  border-color: #4a7c59 !important;
+  box-shadow: 0 0 20px rgba(74, 124, 89, 0.3) !important;
+  background: rgba(0, 0, 0, 0.8) !important;
+}
+
+.amplify-input::placeholder {
+  color: #888 !important;
+  font-style: italic !important;
+}
+
+/* Buttons */
+.amplify-button[data-variation="primary"] {
+  width: 100% !important;
+  padding: 18px 40px !important;
+  background: linear-gradient(45deg, #4a7c59, #6b9b7a) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 15px !important;
+  font-size: 1.2rem !important;
+  font-weight: 700 !important;
+  font-family: 'Cinzel', serif !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 10px 30px rgba(74, 124, 89, 0.3) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  margin-top: 20px !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.amplify-button[data-variation="primary"]:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 15px 40px rgba(74, 124, 89, 0.5) !important;
+}
+
+.amplify-button[data-variation="primary"]::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s;
+}
+
+.amplify-button[data-variation="primary"]:hover::before {
+  left: 100%;
+}
+
+/* Link Buttons */
+.amplify-button[data-variation="link"] {
+  color: #90c695 !important;
+  font-family: 'Crimson Text', serif !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 0 0 10px rgba(144, 198, 149, 0.3) !important;
+}
+
+.amplify-button[data-variation="link"]:hover {
+  color: #b8e6c1 !important;
+  text-shadow: 0 0 15px rgba(184, 230, 193, 0.5) !important;
+}
+
+/* Error Messages */
+.amplify-alert {
+  background: rgba(220, 20, 60, 0.2) !important;
+  border: 2px solid #dc143c !important;
+  border-radius: 12px !important;
+  color: #dc143c !important;
+  padding: 15px !important;
+  margin-bottom: 20px !important;
+  font-family: 'Crimson Text', serif !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+/* Success Messages */
+.amplify-alert[data-variation="success"] {
+  background: rgba(34, 139, 34, 0.2) !important;
+  border-color: #22c55e !important;
+  color: #22c55e !important;
+}
+
+/* Tabs */
+.amplify-tabs {
+  margin-bottom: 30px !important;
+}
+
+.amplify-tabs-item {
+  background: rgba(0, 0, 0, 0.3) !important;
+  border: 2px solid #4a4a4a !important;
+  color: #90c695 !important;
+  font-family: 'Cinzel', serif !important;
+  font-weight: 600 !important;
+  padding: 12px 24px !important;
+  border-radius: 12px 12px 0 0 !important;
+  transition: all 0.3s ease !important;
+}
+
+.amplify-tabs-item[data-state="active"] {
+  background: rgba(74, 124, 89, 0.3) !important;
+  border-color: #4a7c59 !important;
+  color: #b8e6c1 !important;
+  box-shadow: 0 0 15px rgba(74, 124, 89, 0.3) !important;
+}
+
+/* Footer Text */
+.amplify-text {
+  color: #c9ada7 !important;
+  font-family: 'Crimson Text', serif !important;
+  text-align: center !important;
+}
+
+/* Loading Spinner */
+.amplify-loader {
+  border: 3px solid rgba(74, 124, 89, 0.3) !important;
+  border-top-color: #4a7c59 !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .amplify-card {
+    margin: 10px !important;
+    padding: 30px !important;
+  }
+  
+  .amplify-heading {
+    font-size: 2rem !important;
+  }
+}
+
+/* Hide Amplify Branding */
+.amplify-authenticator__footer {
+  display: none !important;
+}
+
+/* Custom Welcome Message */
+.auth-welcome {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #c9ada7;
+  font-family: 'Crimson Text', serif;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+.auth-welcome::before {
+  content: '🏰 ';
+}
+
+.auth-welcome::after {
+  content: ' 🏰';
+}
